@@ -1,0 +1,28 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 10px;
+}
+.sec1{
+    border:2px solid black;
+    padding: 10px;
+    box-sizing: border-box;
+    
+    
+}
+h1,h2{
+    text-decoration: underline;
+}
+span{
+        font-style: italic;
+        font-weight: bold;
+        white-space: nowrap;
+    }
+    a{
+        color:black;
+    }
+    section{
+        margin-top:20px;
+    }
+    img{
+        height: 400px;
+    }
